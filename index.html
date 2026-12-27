@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Abdelaziz Mohamed | Penetration Tester &amp; Security Researcher</title>
-<meta name="description" content="Abdelaziz Mohamed — CEHv13, eWPTXv3, and eMAPTv2 certified Penetration Tester &amp; Security Researcher specializing in web, API, mobile, and network offensive security." />
+<title>Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker</title>
+<meta name="description" content="Abdelaziz Mohamed — eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security. Skilled in web, mobile, and network penetration testing." />
 <meta name="theme-color" content="#030508" />
+<link rel="canonical" href="https://zezo7ammad.github.io/Portfolio/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23030508'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%2300e5ff' font-family='monospace'%3EA%3C/text%3E%3C/svg%3E" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Abdelaziz Mohamed | Penetration Tester &amp; Security Researcher" />
-<meta property="og:description" content="CEHv13, eWPTXv3, and eMAPTv2 certified Penetration Tester — web, API, mobile, and network offensive security portfolio." />
-<meta property="og:image" content="egyxos_profile_picture_black.png" />
+<meta property="og:url" content="https://zezo7ammad.github.io/Portfolio/" />
+<meta property="og:title" content="Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker" />
+<meta property="og:description" content="eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security — web, mobile, and network penetration testing portfolio." />
+<meta property="og:image" content="https://zezo7ammad.github.io/Portfolio/egyxos_profile_picture_black.png" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Abdelaziz Mohamed | Penetration Tester &amp; Security Researcher" />
-<meta name="twitter:description" content="CEHv13, eWPTXv3, and eMAPTv2 certified Penetration Tester — web, API, mobile, and network offensive security portfolio." />
+<meta name="twitter:title" content="Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker" />
+<meta name="twitter:description" content="eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security — web, mobile, and network penetration testing portfolio." />
 <script>
   (function () {
     try {
@@ -151,6 +153,15 @@
   }
   a { color: inherit; text-decoration: none; }
   img { display: block; max-width: 100%; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.84em;
+    color: var(--text);
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 0.1rem 0.38rem;
+    border-radius: 5px;
+  }
 
   /* ── BACKGROUND GRID & SCANLINES ── */
   body::before {
@@ -180,7 +191,7 @@
     z-index: 999;
   }
 
-  /* ── SMOOTH REVEAL ANIMATIONS (WITH STAGGER DELAY WIRED) ── */
+  /* ── SMOOTH REVEAL ANIMATIONS ── */
   .reveal-up {
     opacity: 0;
     transform: translateY(28px);
@@ -346,7 +357,7 @@
 
   .typing-title {
     font-family: var(--mono);
-    font-size: clamp(.92rem, 2.2vw, 1.14rem);
+    font-size: clamp(.86rem, 2vw, 1.08rem);
     color: var(--accent);
     margin-bottom: 1.15rem;
     display: inline-block;
@@ -354,11 +365,11 @@
     overflow: hidden;
     border-right: 2px solid var(--accent);
     width: 0;
-    animation: typing 1.9s steps(31, end) 1 forwards, blink-caret 0.75s step-end infinite;
+    animation: typing 2.1s steps(42, end) 1 forwards, blink-caret 0.75s step-end infinite;
   }
   @keyframes typing {
     from { width: 0; }
-    to { width: 31ch; }
+    to { width: 42ch; }
   }
   @keyframes blink-caret {
     from, to { border-color: transparent; }
@@ -380,6 +391,11 @@
     border: 1px solid var(--accent-border);
     padding: 3px 10px;
     border-radius: calc(var(--radius) - 4px);
+    transition: all 0.2s ease;
+  }
+  a.cert-pill:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 12px var(--accent-glow);
   }
 
   .hero-role {
@@ -467,7 +483,7 @@
   .term-body {
     padding: 1.25rem;
     font-family: var(--mono);
-    font-size: .76rem;
+    font-size: .75rem;
     line-height: 1.82;
   }
   .tc  { color: var(--muted); }
@@ -518,58 +534,34 @@
   }
 
   /* ── PROJECTS & WRITE-UPS CARDS ── */
-  .projects-bento {
+  .card-stack {
     display: flex;
     flex-direction: column;
-    gap: 1.4rem;
+    gap: 1.5rem;
   }
   .project-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: clamp(1.5rem, 3.5vw, 2.2rem);
+    padding: clamp(1.5rem, 3.5vw, 2.3rem);
     position: relative;
     transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     box-shadow: 0 10px 30px rgba(0,0,0,0.3);
     display: flex;
     flex-direction: column;
   }
-  .project-card.featured {
-    grid-column: 1 / -1;
-  }
   .project-card:hover {
     border-color: var(--accent);
     transform: translateY(-4px);
     box-shadow: 0 20px 45px rgba(0,0,0,0.5), 0 0 32px var(--accent-glow);
   }
-  .project-top {
+  .project-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 1rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1rem;
     flex-wrap: wrap;
-  }
-  .project-icon {
-    width: 56px; height: 56px;
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    border-radius: calc(var(--radius) + 2px);
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-    padding: 6px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
-    transition: all 0.3s ease;
-  }
-  .project-card:hover .project-icon {
-    border-color: var(--accent);
-    box-shadow: 0 0 18px var(--accent-glow);
-  }
-  .project-logo {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    border-radius: calc(var(--radius) - 2px);
   }
   .project-link {
     font-family: var(--mono);
@@ -579,10 +571,11 @@
     align-items: center;
     gap: .4rem;
     background: var(--bg);
-    padding: .42rem .88rem;
+    padding: .45rem .9rem;
     border-radius: calc(var(--radius) - 4px);
     border: 1px solid var(--border);
     transition: all 0.25s ease;
+    flex-shrink: 0;
   }
   .project-link:hover {
     color: var(--accent);
@@ -590,41 +583,41 @@
     box-shadow: 0 0 14px var(--accent-glow);
   }
   .project-link svg { width: 12px; height: 12px; }
-  .project-name { font-size: clamp(1.18rem, 2.6vw, 1.45rem); font-weight: 700; margin-bottom: .25rem; }
-  .project-sub { font-size: .84rem; color: var(--accent); font-family: var(--mono); margin-bottom: 1.05rem; }
+  .project-name { font-size: clamp(1.22rem, 2.8vw, 1.5rem); font-weight: 700; margin-bottom: .25rem; }
+  .project-sub { font-size: .85rem; color: var(--accent); font-family: var(--mono); }
 
-  .project-bullets { list-style: none; display: flex; flex-direction: column; gap: .68rem; flex: 1; }
+  .project-bullets { list-style: none; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
   .project-bullets li {
-    font-size: .91rem;
+    font-size: .92rem;
     color: var(--muted);
     padding-left: 1.15rem;
     position: relative;
-    line-height: 1.55;
+    line-height: 1.58;
   }
   .project-bullets li::before {
     content: '▶';
     position: absolute; left: 0;
     color: var(--accent);
     font-size: .55rem;
-    top: .4em;
+    top: .42em;
   }
   .stat-highlight { font-weight: 600; color: var(--text); }
 
   .project-stack {
     display: flex;
     flex-wrap: wrap;
-    gap: .4rem;
+    gap: .42rem;
     margin-top: 1.25rem;
     padding-top: 1rem;
     border-top: 1px solid var(--border);
   }
   .mini-tag {
     font-family: var(--mono);
-    font-size: .69rem;
+    font-size: .7rem;
     color: var(--muted);
     background: var(--bg);
     border: 1px solid var(--border);
-    padding: 2px 8px;
+    padding: 3px 9px;
     border-radius: calc(var(--radius) - 6px);
   }
 
@@ -646,6 +639,36 @@
     padding: 0.22rem 0.65rem;
     border-radius: calc(var(--radius) - 6px);
     text-transform: uppercase;
+  }
+
+  .poc-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: .9rem;
+    margin: 1.1rem 0 1.25rem 0;
+  }
+  .poc-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius) - 4px);
+    padding: .9rem 1rem;
+    overflow-x: auto;
+  }
+  .poc-label {
+    font-family: var(--mono);
+    font-size: .68rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: .45rem;
+    font-weight: 600;
+  }
+  .poc-box pre {
+    font-family: var(--mono);
+    font-size: .73rem;
+    line-height: 1.6;
+    color: var(--muted);
+    white-space: pre;
   }
 
   /* ── EXPERIENCE & EDUCATION ── */
@@ -702,52 +725,57 @@
     top: .4em;
   }
 
-  /* ── CERTIFICATIONS ── */
-  .cert-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.2rem;
-  }
-  .cert-card {
+  /* ── FEATURED CERTIFICATION ── */
+  .cert-featured {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 1.45rem;
+    padding: clamp(1.5rem, 3.5vw, 2rem);
     display: flex;
     align-items: center;
-    gap: 1rem;
+    justify-content: space-between;
+    gap: 1.5rem;
     transition: all 0.3s ease;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.32);
+    flex-wrap: wrap;
   }
-  .cert-card:hover {
+  .cert-featured:hover {
     border-color: var(--accent);
     background: var(--surface-hover);
     transform: translateY(-3px);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.42), 0 0 25px var(--accent-glow);
+    box-shadow: 0 16px 38px rgba(0,0,0,0.45), 0 0 26px var(--accent-glow);
+  }
+  .cert-left {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
   }
   .cert-logo-container {
-    width: 56px; height: 56px;
+    width: 64px; height: 64px;
     background: transparent;
     border-radius: 12px;
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
   }
   .cert-logo { width: 100%; height: 100%; object-fit: contain; }
-  .cert-info { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
-  .cert-name { font-size: 1.05rem; font-weight: 700; line-height: 1.2; margin-bottom: 2px; }
-  .cert-full { font-size: .76rem; color: var(--muted); line-height: 1.35; margin-bottom: 3px; }
-  .cert-issuer { font-size: .74rem; color: var(--dim); font-family: var(--mono); }
-  .cert-credential {
-    font-size: .72rem;
-    color: var(--accent);
+  .cert-info { display: flex; flex-direction: column; justify-content: center; }
+  .cert-name { font-size: 1.15rem; font-weight: 700; line-height: 1.25; margin-bottom: 4px; }
+  .cert-issuer { font-size: .8rem; color: var(--muted); font-family: var(--mono); }
+  .cert-verify-btn {
     font-family: var(--mono);
+    font-size: .76rem;
     font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    padding: .55rem 1rem;
+    border-radius: calc(var(--radius) - 4px);
     display: inline-flex;
     align-items: center;
-    gap: .3rem;
-    margin-top: .4rem;
+    gap: .4rem;
+    white-space: nowrap;
   }
-  .cert-credential svg { width: 11px; height: 11px; }
+  .cert-verify-btn svg { width: 13px; height: 13px; }
 
   /* ── TECHNICAL STACK / SKILLS ── */
   .skills-grid {
@@ -855,9 +883,8 @@
   /* ── RESPONSIVE ── */
   @media (max-width: 980px) {
     .nav-links { display: none; }
-    .cert-grid { grid-template-columns: 1fr; }
-    .projects-bento { grid-template-columns: 1fr; }
     .skills-grid { grid-template-columns: 1fr; }
+    .poc-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 860px) {
     .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
@@ -865,7 +892,7 @@
     .exp-meta { text-align: left; }
     section { padding: 3.5rem 0; }
   }
-  @media (max-width: 560px) {
+  @media (max-width: 620px) {
     nav { height: auto; padding: .65rem 1rem; flex-wrap: wrap; justify-content: center; }
     #hero { padding-top: 120px; }
     .typing-title {
@@ -882,13 +909,13 @@
 
 <!-- NAV WITH LIVE 4-STYLE THEME SWITCHER -->
 <nav>
-  <a href="#hero" class="nav-brand"><span>~/</span>zezo7ammad</a>
+  <a href="https://zezo7ammad.github.io/Portfolio/" class="nav-brand"><span>~/</span>zezo7ammad</a>
 
   <ul class="nav-links">
     <li><a href="#projects">projects</a></li>
     <li><a href="#writeups">write-ups</a></li>
     <li><a href="#experience">experience</a></li>
-    <li><a href="#certifications">credentials</a></li>
+    <li><a href="#certifications">certifications</a></li>
     <li><a href="#skills">skills</a></li>
     <li><a href="mailto:abdelazizmohmed68@gmail.com">contact</a></li>
   </ul>
@@ -916,18 +943,17 @@
       <div class="reveal-up">
         <div class="hero-eyebrow">
           <div class="live-dot"></div>
-          available for opportunities
+          available for opportunities · Giza, Egypt
         </div>
         <h1>Hi, I'm <span class="moving-name">Abdelaziz</span></h1>
-        <div class="typing-title">Penetration Tester &amp; Researcher</div>
+        <div class="typing-title">Junior Penetration Tester | Ethical Hacker</div>
 
         <div class="hero-certs-strip">
-          <span class="cert-pill">CEHv13</span>
-          <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-pill" title="Verify INE eWPTXv3 Credential">eWPTXv3 ↗</a>
-          <span class="cert-pill">eMAPTv2</span>
+          <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-pill" title="Verify INE eWPTX Credential">eWPTX Certified · INE Security ↗</a>
+          <span class="cert-pill">Dual B.S. in Cyber Security</span>
         </div>
 
-        <p class="hero-role">CEHv13, eWPTXv3, and eMAPTv2-certified offensive security specialist pursuing dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining deep manual exploit validation with custom security tooling to uncover and eliminate real-world attack vectors.</p>
+        <p class="hero-role">eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security. Skilled in web, mobile, and network penetration testing, with hands-on training in vulnerability assessment, exploit validation, and remediation reporting. Builds Python security tools, including a web vulnerability scanner with scope enforcement and AI-assisted triage.</p>
 
         <div class="hero-links">
           <a href="mailto:abdelazizmohmed68@gmail.com" class="btn btn-primary">
@@ -955,14 +981,14 @@
           <div><span class="tc">$</span> <span class="ta">whoami</span></div>
           <div><span class="tg">abdelaziz_mohamed</span></div>
           <div>&nbsp;</div>
-          <div><span class="tc">$</span> <span class="ta">cat certs.txt</span></div>
-          <div><span class="ty">CEHv13</span> · <span class="ty">eWPTXv3</span> · <span class="ty">eMAPTv2</span></div>
+          <div><span class="tc">$</span> <span class="ta">cat cert.txt</span></div>
+          <div><span class="ty">eWPTX</span> <span class="tc">(INE Security · Dec 2026)</span></div>
           <div>&nbsp;</div>
           <div><span class="tc">$</span> <span class="ta">ls arsenal/</span></div>
           <div><span class="tg">burpsuite</span> nmap metasploit</div>
-          <div>sqlmap wireshark nuclei zap</div>
+          <div>sqlmap zap nuclei wireshark</div>
           <div>&nbsp;</div>
-          <div><span class="tc">$</span> <span class="ta">./hunt.sh --scope authorized</span></div>
+          <div><span class="tc">$</span> <span class="ta">./egyxos --scope authorized</span></div>
           <div><span class="td">[+]</span> mapping attack surface...<span class="blink"></span></div>
         </div>
       </div>
@@ -972,62 +998,38 @@
 
 <div class="divider"></div>
 
-<!-- PROJECTS -->
+<!-- PROJECTS (SINGLE PROJECT, NO LOGO IMAGE, MATCHING RESUME) -->
 <section id="projects">
   <div class="container">
     <div class="section-label reveal-up">projects</div>
     <h2 class="reveal-up">What I've built</h2>
 
-    <div class="projects-bento">
-      <!-- Project 1: Egyxos Platform / Scanner -->
-      <div class="project-card featured reveal-up">
-        <div class="project-top">
-          <div class="project-icon">
-            <img src="egyxos_profile_picture_black.png" alt="Egyxos Logo" class="project-logo">
+    <div class="card-stack">
+      <div class="project-card reveal-up">
+        <div class="project-header">
+          <div>
+            <div class="project-name">Egyxos</div>
+            <div class="project-sub">AI-Assisted Web Reconnaissance &amp; Vulnerability Assessment Platform</div>
           </div>
           <a href="https://github.com/zezo7ammad/Egyxos" target="_blank" rel="noopener noreferrer" class="project-link">
             <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             View on GitHub
           </a>
         </div>
-        <div class="project-name">Egyxos — Web Recon &amp; Vulnerability Platform</div>
-        <div class="project-sub">Scope-Governed Reconnaissance, Vulnerability Detection &amp; Advisory Triage</div>
-        <ul class="project-bullets">
-          <li>Architected a custom <span class="stat-highlight">Python &amp; FastAPI offensive assessment platform</span> uniting passive surface enumeration, live HTTP probing, technology fingerprinting, and vulnerability checks behind strict allow/deny scope governance.</li>
-          <li>Engineered detection workflows for high-impact web flaws (<span class="stat-highlight">SQLi, SSRF, XSS</span>) deployed across 30+ target domains, cutting manual reconnaissance overhead by <span class="stat-highlight">up to 40%</span>.</li>
-          <li>Implemented secret-redacted advisory triage, human-in-the-loop approval gates, and a tamper-evident <span class="stat-highlight">SHA-256 hash-chained audit trail</span> for actionable bug bounty and pentest reporting.</li>
-        </ul>
-        <div class="project-stack">
-          <span class="mini-tag">Python 3.11+</span>
-          <span class="mini-tag">FastAPI</span>
-          <span class="mini-tag">SQLAlchemy 2.0</span>
-          <span class="mini-tag">Recon Automation</span>
-          <span class="mini-tag">SHA-256 Audit</span>
-        </div>
-      </div>
 
-      <!-- Project 2: Egyxos Suite -->
-      <div class="project-card reveal-up" style="--delay: 0.1s;">
-        <div class="project-top">
-          <div class="project-icon">
-            <img src="egyxos_profile_picture_black.png" alt="Egyxos Suite Logo" class="project-logo" loading="lazy">
-          </div>
-          <a href="https://github.com/zezo7ammad/Egyxos-Suite" target="_blank" rel="noopener noreferrer" class="project-link">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            View on GitHub
-          </a>
-        </div>
-        <div class="project-name">Egyxos Suite</div>
-        <div class="project-sub">Cross-Platform Desktop Security Workbench</div>
         <ul class="project-bullets">
-          <li>Built a desktop web-security workbench using <span class="stat-highlight">Tauri 2 &amp; Rust</span> featuring dedicated workspaces for Targets, Proxy, Scanner, Repeater, Decoder/Compare, and Session History.</li>
-          <li>Implemented passive security analyzers detecting missing <span class="stat-highlight">CSP / X-Content-Type-Options</span> headers and insecure <span class="stat-highlight">HttpOnly / SameSite</span> cookie flags alongside Base64/URL codecs and diffing utilities.</li>
+          <li>Built a web and CLI platform that runs reconnaissance, HTTP probing, and non-destructive vulnerability checks, mapping findings to <span class="stat-highlight">CWE and OWASP Top 10</span>.</li>
+          <li>Enforced authorized-only testing with <span class="stat-highlight">allow/deny scope rules</span>, human approval gates before active scans, and a <span class="stat-highlight">SHA-256 hash-chained audit log</span>.</li>
+          <li>Added <span class="stat-highlight">advisory AI triage (Gemini or local Ollama)</span> with secret redaction and prompt-injection filtering, plus report export to <span class="stat-highlight">HTML, JSON, CSV, Markdown, and SARIF</span>.</li>
         </ul>
+
         <div class="project-stack">
-          <span class="mini-tag">Rust</span>
-          <span class="mini-tag">Tauri v2</span>
-          <span class="mini-tag">HTTP Inspection</span>
-          <span class="mini-tag">Passive Checks</span>
+          <span class="mini-tag">Python</span>
+          <span class="mini-tag">FastAPI</span>
+          <span class="mini-tag">Pydantic</span>
+          <span class="mini-tag">SQLAlchemy</span>
+          <span class="mini-tag">OWASP / CWE</span>
+          <span class="mini-tag">SARIF</span>
         </div>
       </div>
     </div>
@@ -1042,35 +1044,82 @@
     <div class="section-label reveal-up">research</div>
     <h2 class="reveal-up">Security Write-ups</h2>
 
-    <div class="project-card reveal-up">
-      <div class="badge-row">
-        <span class="badge-info">Auth &amp; Session Lifecycle</span>
-        <span class="badge-info">OWASP A07</span>
+    <div class="card-stack">
+      <!-- Write-up 1 -->
+      <div class="project-card reveal-up">
+        <div class="badge-row">
+          <span class="badge-info">Severity: Informational</span>
+          <span class="badge-info">Password Recovery Lifecycle</span>
+        </div>
+        <div class="project-name">Password Reset Token Invalidation Flaw</div>
+        <div class="project-sub" style="margin-bottom: 1rem;">Insufficient Security Configurability &gt; Weak Password Reset Implementation</div>
+
+        <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 1.15rem; line-height: 1.65;">
+          The application fails to invalidate existing password reset tokens when a user updates their password through account settings. Consequently, a reset link requested prior to the password change remains active, allowing an unauthorized party to override the new password.
+        </p>
+
+        <h4 style="color: var(--text); font-family: var(--mono); font-size: 0.78rem; margin-bottom: 0.55rem; text-transform: uppercase;">Reproduction &amp; Remediation:</h4>
+        <ul class="project-bullets">
+          <li><span class="stat-highlight">Business Risk:</span> Users who suspect their account is compromised and attempt to secure it by changing their password remain vulnerable, as pre-existing reset links act as a persistent backdoor.</li>
+          <li><span class="stat-highlight">Steps:</span> Request a reset link ➔ Log in and update password via Settings ➔ Replay the old reset link ➔ Observe that the older token overrides the newly rotated password.</li>
+          <li><span class="stat-highlight">Remediation:</span> Implement a <code>last_password_change</code> timestamp or increment a <code>token_version</code> counter so all prior recovery tokens are invalidated immediately upon password modification.</li>
+        </ul>
       </div>
-      <div class="project-name">Password Reset Token Invalidation Flaw</div>
-      <div class="project-sub">Insufficient Security Configurability &gt; Persistent Reset Token After Credential Rotation</div>
 
-      <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 1.2rem; line-height: 1.65;">
-        The target application failed to revoke previously issued password-reset tokens after an authenticated password change. A reset link generated prior to rotation remained valid, creating a persistent account-takeover backdoor even after a victim rotated compromised credentials.
-      </p>
+      <!-- Write-up 2: Summarized Post-Password-Change JWT Persistence -->
+      <div class="project-card reveal-up" style="--delay: 0.1s;">
+        <div class="badge-row">
+          <span class="badge-info">Session &amp; JWT Revocation</span>
+          <span class="badge-info">Read &amp; Write Persistence</span>
+          <span class="badge-info">Verified &times;3 Runs</span>
+        </div>
+        <div class="project-name">Post-Password-Change API JWT Persistence (Read &amp; Write Access)</div>
+        <div class="project-sub" style="margin-bottom: 1rem;">Broken Session Management &gt; Unrevoked Bearer JWT After Credential Rotation</div>
 
-      <h4 style="color: var(--text); font-family: var(--mono); font-size: 0.78rem; margin-bottom: 0.55rem; text-transform: uppercase;">Reproduction &amp; Remediation:</h4>
-      <ul class="project-bullets">
-        <li><span class="stat-highlight">Business Risk:</span> Users responding to suspected compromise by rotating their password remain exposed if an attacker already triggered or intercepted a prior reset token.</li>
-        <li><span class="stat-highlight">Attack Flow:</span> Trigger password reset link ➔ Authenticate &amp; update password via Account Settings ➔ Replay the older reset token ➔ Confirm it overwrites the newly rotated password.</li>
-        <li><span class="stat-highlight">Remediation:</span> Bind reset tokens to a <code>last_password_change</code> timestamp or increment a per-user <code>token_version</code> counter so credential changes immediately invalidate all outstanding recovery tokens.</li>
-      </ul>
+        <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 0.9rem; line-height: 1.65;">
+          After an account password change, the web application revokes active browser cookie sessions (<code>302</code> to <code>/log_in</code>), but previously issued Bearer JWTs embedded in the frontend bootstrap (<code>__NEXT_DATA__</code>) remain valid on <code>api.target.com</code> for both authenticated reads and state-changing writes until expiration (~15 minutes). A control test via <code>POST /log_out</code> confirmed the backend already enforces server-side JWT revocation (<code>401</code> on replay), isolating the gap to the password-change handler.
+        </p>
+
+        <div class="poc-grid">
+          <div class="poc-box">
+            <div class="poc-label">Post-Rotation Replay (Burp Suite)</div>
+            <pre>PATCH /videos/&lt;REDACTED_ID&gt; HTTP/2
+Host: api.target.com
+Authorization: jwt &lt;SESSION_B_JWT_REDACTED&gt;
+Content-Type: application/json
+
+{"name":"z7oBurp_WRITTEN_BY_OLD_JWT"}</pre>
+          </div>
+          <div class="poc-box">
+            <div class="poc-label">Server Response (Write Persisted)</div>
+            <pre>HTTP/2 200 OK
+Content-Type: application/json
+
+{
+  "uri": "/videos/&lt;REDACTED_ID&gt;",
+  "name": "z7oBurp_WRITTEN_BY_OLD_JWT"
+}</pre>
+          </div>
+        </div>
+
+        <h4 style="color: var(--text); font-family: var(--mono); font-size: 0.78rem; margin-bottom: 0.55rem; text-transform: uppercase;">Verification, Scope &amp; Remediation:</h4>
+        <ul class="project-bullets">
+          <li><span class="stat-highlight">Impact:</span> An attacker holding a pre-rotation JWT (carrying <code>create edit delete email</code> scopes and no <code>iat</code> claim) retains full API read/write control for up to ~15 minutes precisely when the victim believes rotating their password contained a compromise (<code>CVSS PR:L</code>).</li>
+          <li><span class="stat-highlight">Methodology &amp; Control Proof:</span> Reproduced across 3 independent runs—extracted Session B's JWT from <code>__NEXT_DATA__.props.pageProps.viewerBootstrap.jwt</code>, rotated the password in Session A, verified Session B's browser cookie was revoked, then confirmed persistent API writes via <code>PATCH /videos/&lt;id&gt;</code> while probing 7 token-minting endpoints to verify the stale JWT cannot refresh beyond <code>exp</code>.</li>
+          <li><span class="stat-highlight">Remediation:</span> Invoke the existing server-side JWT revocation routine (already proven working on <code>POST /log_out</code>) inside the <code>change_password</code> flow to invalidate all active session tokens immediately upon credential change.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <div class="divider"></div>
 
-<!-- EXPERIENCE & EDUCATION -->
+<!-- WORK EXPERIENCE & EDUCATION -->
 <section id="experience">
   <div class="container">
     <div class="section-label reveal-up">experience &amp; education</div>
-    <h2 class="reveal-up">Background</h2>
+    <h2 class="reveal-up">Work &amp; Academic Background</h2>
 
     <div class="exp-list">
       <!-- NTI -->
@@ -1083,9 +1132,9 @@
           <div class="exp-date">Sep 2026 – Oct 2026</div>
         </div>
         <ul class="exp-bullets">
-          <li>Conducted hands-on vulnerability assessments and exploit validation across <span class="stat-highlight">15+ simulated enterprise network environments</span>, identifying and prioritizing <span class="stat-highlight">30+ configuration weaknesses</span> across routers, switches, and endpoints.</li>
-          <li>Configured and audited firewall rule sets and access control policies to enforce network segmentation, restricting unauthorized traffic across test topologies.</li>
-          <li>Performed deep packet and surface analysis with <span class="stat-highlight">Wireshark</span> and <span class="stat-highlight">Nmap</span> across 15+ target nodes to detect anomalies, map internal attack paths, and deliver remediation guidance.</li>
+          <li>Conducted hands-on vulnerability assessments and exploit validation across <span class="stat-highlight">15+ simulated enterprise network environments</span>, identifying and prioritizing <span class="stat-highlight">30+ configuration weaknesses</span>.</li>
+          <li>Configured and tested firewall rule sets and access control policies to enforce network segmentation, implementing <span class="stat-highlight">least-privilege egress/ingress filtering</span> across segmented VLANs.</li>
+          <li>Performed network traffic analysis using <span class="stat-highlight">Wireshark</span> and <span class="stat-highlight">Nmap</span> on 15+ target nodes to detect anomalies, map attack surfaces, and deliver detailed remediation guidance for internal infrastructure.</li>
         </ul>
       </div>
 
@@ -1099,13 +1148,13 @@
           <div class="exp-date">Dec 2024 – May 2025</div>
         </div>
         <ul class="exp-bullets">
-          <li>Executed manual security assessments and exploit validation across <span class="stat-highlight">20+ web applications</span>, uncovering critical flaws including SQL Injection, XSS, IDOR, and Broken Authentication.</li>
-          <li>Partnered with engineering teams to validate fixes and implement defense-in-depth controls aligned with the <span class="stat-highlight">OWASP Top 10</span> and ASVS guidelines.</li>
-          <li>Authored executive and developer-ready penetration testing reports detailing proof-of-concept reproduction steps, business impact, and actionable remediation.</li>
+          <li>Performed security assessments on <span class="stat-highlight">20+ web applications</span>, successfully executing exploit validation and uncovering critical vulnerabilities including SQL Injection, XSS, and Broken Authentication.</li>
+          <li>Collaborated with development teams to provide actionable remediation guidance and strategies based on the <span class="stat-highlight">OWASP framework</span>, reducing application risk scores.</li>
+          <li>Drafted detailed technical remediation reports addressing OWASP Top 10 vulnerabilities (including SQLi, XSS, and IDOR) for development and executive teams.</li>
         </ul>
       </div>
 
-      <!-- Dual B.S. Education -->
+      <!-- Education -->
       <div class="exp-item reveal-up" style="--delay: 0.2s;">
         <div>
           <h3>Dual Bachelor of Science in Cyber Security</h3>
@@ -1115,7 +1164,7 @@
           <div class="exp-date">Expected 2027</div>
         </div>
         <ul class="exp-bullets">
-          <li>Dual-degree cybersecurity curriculum covering offensive security, network architecture, applied cryptography, secure software engineering, and digital forensics.</li>
+          <li>Pursuing dual B.S. degrees in Cyber Security · Languages: <span class="stat-highlight">Arabic</span> (Native) &amp; <span class="stat-highlight">English</span> (B2 — Professional Working Proficiency).</li>
         </ul>
       </div>
     </div>
@@ -1124,115 +1173,85 @@
 
 <div class="divider"></div>
 
-<!-- CERTIFICATIONS -->
+<!-- CERTIFICATIONS (eWPTX ONLY, MATCHING UPDATED RESUME) -->
 <section id="certifications">
   <div class="container">
     <div class="section-label reveal-up">certifications</div>
-    <h2 class="reveal-up">Verified Credentials</h2>
+    <h2 class="reveal-up">Verified Credential</h2>
 
-    <div class="cert-grid">
-      <!-- CEHv13 -->
-      <div class="cert-card reveal-up">
+    <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-featured reveal-up">
+      <div class="cert-left">
         <div class="cert-logo-container">
-          <img src="CEH.png" alt="CEHv13 Logo" class="cert-logo" loading="lazy">
+          <img src="ewptx.png" alt="eWPTX Logo" class="cert-logo" loading="lazy">
         </div>
         <div class="cert-info">
-          <div class="cert-name">CEHv13</div>
-          <div class="cert-full">Certified Ethical Hacker</div>
-          <div class="cert-issuer">EC-Council</div>
+          <div class="cert-name">eLearnSecurity Web Application Penetration Tester eXtreme (eWPTX)</div>
+          <div class="cert-issuer">INE Security · Dec 2026</div>
         </div>
       </div>
-
-      <!-- eWPTXv3 -->
-      <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-card reveal-up" style="--delay: 0.1s;">
-        <div class="cert-logo-container">
-          <img src="ewptx.png" alt="eWPTXv3 Logo" class="cert-logo" loading="lazy">
-        </div>
-        <div class="cert-info">
-          <div class="cert-name">eWPTXv3</div>
-          <div class="cert-full">Web App Pentester eXtreme</div>
-          <div class="cert-issuer">INE / eLearnSecurity</div>
-          <span class="cert-credential">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Verify Credential
-          </span>
-        </div>
-      </a>
-
-      <!-- eMAPTv2 -->
-      <div class="cert-card reveal-up" style="--delay: 0.2s;">
-        <div class="cert-logo-container">
-          <img src="emapt.png" alt="eMAPTv2 Logo" class="cert-logo" loading="lazy">
-        </div>
-        <div class="cert-info">
-          <div class="cert-name">eMAPTv2</div>
-          <div class="cert-full">Mobile App Pentester</div>
-          <div class="cert-issuer">INE / eLearnSecurity</div>
-        </div>
-      </div>
-    </div>
+      <span class="cert-verify-btn">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        Verify Credential
+      </span>
+    </a>
   </div>
 </section>
 
 <div class="divider"></div>
 
-<!-- SKILLS -->
+<!-- SKILLS (MATCHING UPDATED RESUME) -->
 <section id="skills">
   <div class="container">
-    <div class="section-label reveal-up">skills</div>
+    <div class="section-label reveal-up">technical skills</div>
     <h2 class="reveal-up">Technical Arsenal</h2>
 
     <div class="skills-grid">
       <div class="skill-group reveal-up">
-        <div class="skill-group-title">offensive &amp; recon tooling</div>
+        <div class="skill-group-title">offensive security</div>
         <div class="skill-tags">
           <span class="tag">Burp Suite</span>
           <span class="tag">Nmap</span>
           <span class="tag">Metasploit</span>
-          <span class="tag">SQLmap</span>
+          <span class="tag">SQLMap</span>
           <span class="tag">OWASP ZAP</span>
           <span class="tag">Nuclei</span>
-          <span class="tag">Subfinder</span>
           <span class="tag">Wireshark</span>
-          <span class="tag">Nessus</span>
-        </div>
-      </div>
-
-      <div class="skill-group reveal-up" style="--delay: 0.1s;">
-        <div class="skill-group-title">offensive domains</div>
-        <div class="skill-tags">
-          <span class="tag">Web &amp; API Pentesting</span>
-          <span class="tag">OWASP Top 10</span>
-          <span class="tag">IDOR / BOLA</span>
-          <span class="tag">Auth &amp; Session Flaws</span>
-          <span class="tag">Mobile App Security</span>
+          <span class="tag">Manual Exploitation</span>
           <span class="tag">Exploit Validation</span>
+          <span class="tag">Vulnerability Assessment</span>
           <span class="tag">Threat Modeling</span>
         </div>
       </div>
 
+      <div class="skill-group reveal-up" style="--delay: 0.1s;">
+        <div class="skill-group-title">security domains</div>
+        <div class="skill-tags">
+          <span class="tag">Web Application Penetration Testing</span>
+          <span class="tag">Mobile Application Security</span>
+          <span class="tag">Network Security</span>
+          <span class="tag">OWASP Top 10</span>
+          <span class="tag">Remediation Guidance</span>
+        </div>
+      </div>
+
       <div class="skill-group reveal-up" style="--delay: 0.15s;">
-        <div class="skill-group-title">engineering &amp; automation</div>
+        <div class="skill-group-title">programming &amp; tooling</div>
         <div class="skill-tags">
           <span class="tag">Python</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">Rust</span>
-          <span class="tag">Bash</span>
-          <span class="tag">Java</span>
           <span class="tag">Security Automation</span>
-          <span class="tag">Applied Cryptography</span>
+          <span class="tag">Cryptography</span>
+          <span class="tag">API Integration</span>
+          <span class="tag">Bash</span>
         </div>
       </div>
 
       <div class="skill-group reveal-up" style="--delay: 0.2s;">
-        <div class="skill-group-title">infrastructure &amp; network</div>
+        <div class="skill-group-title">infrastructure &amp; networking</div>
         <div class="skill-tags">
-          <span class="tag">Linux / Kali</span>
+          <span class="tag">Linux (Kali)</span>
           <span class="tag">TCP/IP</span>
           <span class="tag">Routing &amp; Switching</span>
-          <span class="tag">Firewalls</span>
-          <span class="tag">VPNs</span>
-          <span class="tag">Network Segmentation</span>
+          <span class="tag">Firewall Configuration</span>
           <span class="tag">Access Control</span>
         </div>
       </div>
@@ -1244,6 +1263,7 @@
 <footer>
   <div class="container">
     <ul class="footer-links">
+      <li><a href="https://zezo7ammad.github.io/Portfolio/">zezo7ammad.github.io/Portfolio</a></li>
       <li><a href="mailto:abdelazizmohmed68@gmail.com">abdelazizmohmed68@gmail.com</a></li>
       <li><a href="https://github.com/zezo7ammad" target="_blank" rel="noopener noreferrer">GitHub</a></li>
       <li><a href="https://www.linkedin.com/in/abdelaziz-mohamed5" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
@@ -1251,7 +1271,7 @@
       <li><a href="https://x.com/zezo7ammad" target="_blank" rel="noopener noreferrer">X</a></li>
       <li><a href="Abdelaziz_Mohamed_Resume.pdf" download="Abdelaziz_Mohamed_Resume.pdf">Resume (PDF)</a></li>
     </ul>
-    <div class="footer-copy">Abdelaziz Mohamed · zezo7ammad</div>
+    <div class="footer-copy">Abdelaziz Mohamed · Giza, Egypt</div>
   </div>
 </footer>
 
