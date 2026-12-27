@@ -512,6 +512,8 @@
   .cert-info { display: flex; flex-direction: column; justify-content: center; }
   .cert-name { font-size: 1rem; font-weight: 700; line-height: 1.2; margin-bottom: 2px; }
   .cert-issuer { font-size: .78rem; color: var(--muted); font-family: var(--mono); }
+  .cert-credential { font-size: .72rem; color: var(--accent); font-family: var(--mono); display: inline-flex; align-items: center; gap: .3rem; margin-top: .35rem; }
+  .cert-credential svg { width: 11px; height: 11px; }
 
   /* ── TECHNICAL STACK / SKILLS ── */
   .skills-grid {
@@ -835,15 +837,19 @@
       </div>
 
       <!-- eWPTX -->
-      <div class="cert-card reveal-up" style="--delay: 0.1s;">
+      <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-card reveal-up" style="--delay: 0.1s;">
         <div class="cert-logo-container">
           <img src="ewptx.png" alt="eWPTX Logo" class="cert-logo" loading="lazy">
         </div>
         <div class="cert-info">
           <div class="cert-name">eWPTX</div>
           <div class="cert-issuer">eLearnSecurity</div>
+          <span class="cert-credential">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Verify Credential
+          </span>
         </div>
-      </div>
+      </a>
 
       <!-- eMAPT -->
       <div class="cert-card reveal-up" style="--delay: 0.2s;">
