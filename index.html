@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker</title>
-<meta name="description" content="Abdelaziz Mohamed — eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security. Skilled in web, mobile, and network penetration testing." />
+<title>Abdelaziz Mohamed | Junior Penetration Tester</title>
+<meta name="description" content="Abdelaziz Mohamed — eWPTX certified Junior Penetration Tester skilled in web, API, and network penetration testing, bug bounty research, and Python security tools." />
 <meta name="theme-color" content="#030508" />
 <link rel="canonical" href="https://zezo7ammad.github.io/Portfolio/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23030508'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%2300e5ff' font-family='monospace'%3EA%3C/text%3E%3C/svg%3E" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://zezo7ammad.github.io/Portfolio/" />
-<meta property="og:title" content="Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker" />
-<meta property="og:description" content="eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security — web, mobile, and network penetration testing portfolio." />
+<meta property="og:title" content="Abdelaziz Mohamed | Junior Penetration Tester" />
+<meta property="og:description" content="eWPTX certified Junior Penetration Tester skilled in web, API, and network penetration testing, bug bounty research, and Python security tools." />
 <meta property="og:image" content="https://zezo7ammad.github.io/Portfolio/egyxos_profile_picture_black.png" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Abdelaziz Mohamed | Junior Penetration Tester &amp; Ethical Hacker" />
-<meta name="twitter:description" content="eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security — web, mobile, and network penetration testing portfolio." />
+<meta name="twitter:title" content="Abdelaziz Mohamed | Junior Penetration Tester" />
+<meta name="twitter:description" content="eWPTX certified Junior Penetration Tester skilled in web, API, and network penetration testing, bug bounty research, and Python security tools." />
 <script>
   (function () {
     try {
@@ -365,11 +365,11 @@
     overflow: hidden;
     border-right: 2px solid var(--accent);
     width: 0;
-    animation: typing 2.1s steps(42, end) 1 forwards, blink-caret 0.75s step-end infinite;
+    animation: typing 2.1s steps(25, end) 1 forwards, blink-caret 0.75s step-end infinite;
   }
   @keyframes typing {
     from { width: 0; }
-    to { width: 42ch; }
+    to { width: 25ch; }
   }
   @keyframes blink-caret {
     from, to { border-color: transparent; }
@@ -946,14 +946,14 @@
           available for opportunities · Giza, Egypt
         </div>
         <h1>Hi, I'm <span class="moving-name">Abdelaziz</span></h1>
-        <div class="typing-title">Junior Penetration Tester | Ethical Hacker</div>
+        <div class="typing-title">Junior Penetration Tester</div>
 
         <div class="hero-certs-strip">
           <a href="https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986" target="_blank" rel="noopener noreferrer" class="cert-pill" title="Verify INE eWPTX Credential">eWPTX Certified · INE Security ↗</a>
           <span class="cert-pill">Dual B.S. in Cyber Security</span>
         </div>
 
-        <p class="hero-role">eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security. Skilled in web, mobile, and network penetration testing, with hands-on training in vulnerability assessment, exploit validation, and remediation reporting. Builds Python security tools, including a web vulnerability scanner with scope enforcement and AI-assisted triage.</p>
+        <p class="hero-role">eWPTX certified Junior Penetration Tester pursuing dual B.S. degrees in Cyber Security. Skilled in web, API, and network penetration testing, with hands-on training in network security. Has reported authentication and session flaws through bug bounty programs. Builds Python security tools, including a web vulnerability scanner with scope enforcement and AI-assisted triage.</p>
 
         <div class="hero-links">
           <a href="mailto:abdelazizmohmed68@gmail.com" class="btn btn-primary">
@@ -984,8 +984,8 @@
           <div><span class="ty">eWPTX</span> <span class="tc">(INE Security · Dec 2026)</span></div>
           <div>&nbsp;</div>
           <div><span class="tc">$</span> <span class="ta">ls arsenal/</span></div>
-          <div><span class="tg">burpsuite</span> nmap metasploit</div>
-          <div>sqlmap zap nuclei wireshark</div>
+          <div><span class="tg">burpsuite</span> nmap nuclei ffuf</div>
+          <div>sqlmap subfinder httpx wireshark</div>
           <div>&nbsp;</div>
           <div><span class="tc">$</span> <span class="ta">./egyxos --scope authorized</span></div>
           <div><span class="td">[+]</span> mapping attack surface...<span class="blink"></span></div>
@@ -1047,7 +1047,6 @@
       <!-- Write-up 1 -->
       <div class="project-card reveal-up">
         <div class="badge-row">
-          <span class="badge-info">Severity: Informational</span>
           <span class="badge-info">Password Recovery Lifecycle</span>
         </div>
         <div class="project-name">Password Reset Token Invalidation Flaw</div>
@@ -1076,13 +1075,13 @@
         <div class="project-sub" style="margin-bottom: 1rem;">Broken Session Management &gt; Unrevoked Bearer JWT After Credential Rotation</div>
 
         <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 0.9rem; line-height: 1.65;">
-          After an account password change, the web application revokes active browser cookie sessions (<code>302</code> to <code>/log_in</code>), but previously issued Bearer JWTs embedded in the frontend bootstrap (<code>__NEXT_DATA__</code>) remain valid on <code>api.target.com</code> for both authenticated reads and state-changing writes until expiration (~15 minutes). A control test via <code>POST /log_out</code> confirmed the backend already enforces server-side JWT revocation (<code>401</code> on replay), isolating the gap to the password-change handler.
+          After an account password change, the web application revokes active browser cookie sessions (<code>302</code> to <code>/log_in</code>), but previously issued Bearer JWTs remain valid on <code>api.target.com</code> for both authenticated reads and state-changing writes until expiration (~15 minutes). A control test via <code>POST /log_out</code> confirmed the backend already enforces server-side JWT revocation (<code>401</code> on replay), isolating the gap to the password-change handler.
         </p>
 
         <div class="poc-grid">
           <div class="poc-box">
             <div class="poc-label">Post-Rotation Replay (Burp Suite)</div>
-            <pre>PATCH /videos/&lt;REDACTED_ID&gt; HTTP/2
+            <pre>PATCH /resources/&lt;REDACTED_ID&gt; HTTP/2
 Host: api.target.com
 Authorization: jwt &lt;SESSION_B_JWT_REDACTED&gt;
 Content-Type: application/json
@@ -1095,7 +1094,7 @@ Content-Type: application/json
 Content-Type: application/json
 
 {
-  "uri": "/videos/&lt;REDACTED_ID&gt;",
+  "uri": "/resources/&lt;REDACTED_ID&gt;",
   "name": "z7oBurp_WRITTEN_BY_OLD_JWT"
 }</pre>
           </div>
@@ -1103,8 +1102,8 @@ Content-Type: application/json
 
         <h4 style="color: var(--text); font-family: var(--mono); font-size: 0.78rem; margin-bottom: 0.55rem; text-transform: uppercase;">Verification, Scope &amp; Remediation:</h4>
         <ul class="project-bullets">
-          <li><span class="stat-highlight">Impact:</span> An attacker holding a pre-rotation JWT (carrying <code>create edit delete email</code> scopes and no <code>iat</code> claim) retains full API read/write control for up to ~15 minutes precisely when the victim believes rotating their password contained a compromise (<code>CVSS PR:L</code>).</li>
-          <li><span class="stat-highlight">Methodology &amp; Control Proof:</span> Reproduced across 3 independent runs—extracted Session B's JWT from <code>__NEXT_DATA__.props.pageProps.viewerBootstrap.jwt</code>, rotated the password in Session A, verified Session B's browser cookie was revoked, then confirmed persistent API writes via <code>PATCH /videos/&lt;id&gt;</code> while probing 7 token-minting endpoints to verify the stale JWT cannot refresh beyond <code>exp</code>.</li>
+          <li><span class="stat-highlight">Impact:</span> An attacker holding a pre-rotation JWT retains full API read/write control for up to ~15 minutes precisely when the victim believes rotating their password contained a compromise (<code>CVSS PR:L</code>).</li>
+          <li><span class="stat-highlight">Methodology &amp; Control Proof:</span> Reproduced across 3 independent runs—extracted Session B's JWT from the client session, rotated the password in Session A, verified Session B's browser cookie was revoked, then confirmed persistent API writes via <code>PATCH /resources/&lt;id&gt;</code> while probing token-minting endpoints to verify the stale JWT cannot refresh beyond <code>exp</code>.</li>
           <li><span class="stat-highlight">Remediation:</span> Invoke the existing server-side JWT revocation routine (already proven working on <code>POST /log_out</code>) inside the <code>change_password</code> flow to invalidate all active session tokens immediately upon credential change.</li>
         </ul>
       </div>
@@ -1121,8 +1120,23 @@ Content-Type: application/json
     <h2 class="reveal-up">Work &amp; Academic Background</h2>
 
     <div class="exp-list">
-      <!-- NTI -->
+      <!-- Bug Bounty -->
       <div class="exp-item reveal-up">
+        <div>
+          <h3>Independent Security Researcher</h3>
+          <h4>Bug Bounty Programs</h4>
+        </div>
+        <div class="exp-meta">
+          <div class="exp-date">Dec 2024 – Present</div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Demonstrated broken JWT invalidation allowing read/write API access for up to about 15 minutes after a password change, reproduced across 3 test runs in Burp Suite (Medium severity).</li>
+          <li>Identified improper token invalidation that left pre-change password reset links valid after password updates, and recommended revoking them on every change.</li>
+        </ul>
+      </div>
+
+      <!-- NTI -->
+      <div class="exp-item reveal-up" style="--delay: 0.1s;">
         <div>
           <h3>Network Security Trainee</h3>
           <h4>National Telecommunication Institute (NTI)</h4>
@@ -1131,25 +1145,9 @@ Content-Type: application/json
           <div class="exp-date">Sep 2026 – Oct 2026</div>
         </div>
         <ul class="exp-bullets">
-          <li>Conducted hands-on vulnerability assessments and exploit validation across <span class="stat-highlight">15+ simulated enterprise network environments</span>, identifying and prioritizing <span class="stat-highlight">30+ configuration weaknesses</span>.</li>
-          <li>Configured and tested firewall rule sets and access control policies to enforce network segmentation, implementing <span class="stat-highlight">least-privilege egress/ingress filtering</span> across segmented VLANs.</li>
-          <li>Performed network traffic analysis using <span class="stat-highlight">Wireshark</span> and <span class="stat-highlight">Nmap</span> on 15+ target nodes to detect anomalies, map attack surfaces, and deliver detailed remediation guidance for internal infrastructure.</li>
-        </ul>
-      </div>
-
-      <!-- AOU -->
-      <div class="exp-item reveal-up" style="--delay: 0.1s;">
-        <div>
-          <h3>Web Application Penetration Tester Trainee</h3>
-          <h4>Arab Open University (AOU)</h4>
-        </div>
-        <div class="exp-meta">
-          <div class="exp-date">Dec 2024 – May 2025</div>
-        </div>
-        <ul class="exp-bullets">
-          <li>Performed security assessments on <span class="stat-highlight">20+ web applications</span>, successfully executing exploit validation and uncovering critical vulnerabilities including SQL Injection, XSS, and Broken Authentication.</li>
-          <li>Collaborated with development teams to provide actionable remediation guidance and strategies based on the <span class="stat-highlight">OWASP framework</span>, reducing application risk scores.</li>
-          <li>Drafted detailed technical remediation reports addressing OWASP Top 10 vulnerabilities (including SQLi, XSS, and IDOR) for development and executive teams.</li>
+          <li>Completed a 120-hour summer program covering threats, vulnerabilities, mitigations and security architecture.</li>
+          <li>Studied security operations, including vulnerability management, monitoring, IAM and incident response.</li>
+          <li>Practiced in hands-on labs using simulation tools and virtual machines.</li>
         </ul>
       </div>
 
@@ -1163,7 +1161,7 @@ Content-Type: application/json
           <div class="exp-date">Expected 2027</div>
         </div>
         <ul class="exp-bullets">
-          <li>Pursuing dual B.S. degrees in Cyber Security · Languages: <span class="stat-highlight">Arabic</span> (Native) &amp; <span class="stat-highlight">English</span> (B2 — Professional Working Proficiency).</li>
+          <li>Pursuing dual B.S. degrees in Cyber Security · Languages: <span class="stat-highlight">Arabic</span> (Native) &amp; <span class="stat-highlight">English</span> (Professional Working Proficiency).</li>
         </ul>
       </div>
     </div>
@@ -1210,15 +1208,12 @@ Content-Type: application/json
         <div class="skill-tags">
           <span class="tag">Burp Suite</span>
           <span class="tag">Nmap</span>
-          <span class="tag">Metasploit</span>
-          <span class="tag">SQLMap</span>
-          <span class="tag">OWASP ZAP</span>
           <span class="tag">Nuclei</span>
+          <span class="tag">FFUF</span>
+          <span class="tag">SQLmap</span>
+          <span class="tag">Subfinder</span>
+          <span class="tag">HTTPX</span>
           <span class="tag">Wireshark</span>
-          <span class="tag">Manual Exploitation</span>
-          <span class="tag">Exploit Validation</span>
-          <span class="tag">Vulnerability Assessment</span>
-          <span class="tag">Threat Modeling</span>
         </div>
       </div>
 
@@ -1226,31 +1221,35 @@ Content-Type: application/json
         <div class="skill-group-title">security domains</div>
         <div class="skill-tags">
           <span class="tag">Web Application Penetration Testing</span>
-          <span class="tag">Mobile Application Security</span>
-          <span class="tag">Network Security</span>
-          <span class="tag">OWASP Top 10</span>
-          <span class="tag">Remediation Guidance</span>
+          <span class="tag">API Security Testing</span>
+          <span class="tag">Network Penetration Testing</span>
         </div>
       </div>
 
       <div class="skill-group reveal-up" style="--delay: 0.15s;">
         <div class="skill-group-title">programming &amp; tooling</div>
         <div class="skill-tags">
-          <span class="tag">Python</span>
-          <span class="tag">Security Automation</span>
-          <span class="tag">Cryptography</span>
-          <span class="tag">API Integration</span>
+          <span class="tag">Python (Security Automation, Cryptography, API Integration)</span>
           <span class="tag">Bash</span>
         </div>
       </div>
 
       <div class="skill-group reveal-up" style="--delay: 0.2s;">
+        <div class="skill-group-title">web technologies</div>
+        <div class="skill-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up" style="--delay: 0.25s;">
         <div class="skill-group-title">infrastructure &amp; networking</div>
         <div class="skill-tags">
           <span class="tag">Linux (Kali)</span>
           <span class="tag">TCP/IP</span>
           <span class="tag">Routing &amp; Switching</span>
-          <span class="tag">Firewall Configuration</span>
+          <span class="tag">Firewalls</span>
           <span class="tag">Access Control</span>
         </div>
       </div>
